@@ -116,7 +116,6 @@
     (ok recipient-amount)
   )
 )
-
 (define-public (deposit (amount uint))
   (begin
     (asserts! (> amount u0) err-insufficient-amount)
