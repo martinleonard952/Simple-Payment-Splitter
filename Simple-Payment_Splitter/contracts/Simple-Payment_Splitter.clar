@@ -76,7 +76,6 @@
     )
   )
 )
-
 (define-public (remove-recipient (recipient principal))
   (begin
     (asserts! (is-eq tx-sender contract-owner) err-owner-only)
