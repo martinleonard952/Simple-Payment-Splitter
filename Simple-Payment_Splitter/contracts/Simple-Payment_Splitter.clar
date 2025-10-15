@@ -99,7 +99,6 @@
     (ok balance)
   )
 )
-
 (define-public (withdraw)
   (let
     (
