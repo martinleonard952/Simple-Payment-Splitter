@@ -49,7 +49,6 @@
 )
 
 ;; Public functions
-
 (define-public (add-recipient (recipient principal) (shares uint))
   (begin
     (asserts! (is-eq tx-sender contract-owner) err-owner-only)
