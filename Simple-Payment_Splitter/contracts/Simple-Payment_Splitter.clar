@@ -19,7 +19,6 @@
 (define-map recipient-withdrawn principal uint)
 
 ;; Read-only functions
-
 (define-read-only (get-recipient-shares (recipient principal))
   (default-to u0 (map-get? recipients recipient))
 )
